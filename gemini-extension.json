@@ -1,0 +1,14 @@
+{
+  "name": "human-secret-shop",
+  "version": "1.0.0",
+  "description": "Request an authorized customer experience evaluation of your business’s published support or sales line. Callers explain the QA purpose and obtain consent before testing.",
+  "mcpServers": {
+    "human-secret-shop": {
+      "type": "http",
+      "url": "https://humansecretshop.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

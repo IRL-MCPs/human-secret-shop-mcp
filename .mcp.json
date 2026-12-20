@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "human-secret-shop": {
+      "type": "http",
+      "url": "https://humansecretshop.com/mcp"
+    }
+  }
+}
